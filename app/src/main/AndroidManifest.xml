@@ -13,6 +13,9 @@
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
         android:maxSdkVersion="32" />
 
+    <!-- Vibración al guardar registro -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -55,6 +58,12 @@
             android:name=".LocationActivity"
             android:exported="false"
             android:label="Ubicación"
+            android:theme="@style/Theme.MyApplication" />
+
+        <activity
+            android:name=".PhotoLocationActivity"
+            android:exported="false"
+            android:label="Reto: Foto con GPS"
             android:theme="@style/Theme.MyApplication" />
 
     </application>

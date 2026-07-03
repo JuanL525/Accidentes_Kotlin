@@ -1,3 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">Registro de Accidentes</string>
+    <string name="accident_form_title">Registro de Accidentes de Tránsito</string>
+    <string name="accident_type">Tipo de accidente</string>
+    <string name="accident_date">Fecha del siniestro</string>
+    <string name="license_plate">Matrícula del vehículo</string>
+    <string name="driver_name">Nombre del conductor</string>
+    <string name="driver_id">Cédula del conductor</string>
+    <string name="observations">Observaciones</string>
+    <string name="photos_section">Fotografías del siniestro</string>
+    <string name="add_photo">Agregar foto</string>
+    <string name="remove_photo">Eliminar foto</string>
+    <string name="no_photos_hint">Opcional: puede agregar una o más fotografías del accidente.</string>
+    <string name="location_section">Ubicación GPS</string>
+    <string name="gps_location">Coordenadas del siniestro</string>
+    <string name="getting_location">Obteniendo ubicación…</string>
+    <string name="location_not_obtained">Ubicación no obtenida. Presione el botón para capturar GPS.</string>
+    <string name="get_location">Obtener ubicación GPS</string>
+    <string name="refresh_location">Actualizar ubicación</string>
+    <string name="latitude">Latitud: %1$.6f</string>
+    <string name="longitude">Longitud: %1$.6f</string>
+    <string name="accuracy">Precisión: %1$.1f metros</string>
+    <string name="save_accident">Guardar accidente</string>
+    <string name="confirm">Confirmar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="permissions_required">Se requieren permisos de cámara y ubicación para registrar accidentes.</string>
+    <string name="grant_permissions">Conceder permisos</string>
+    <string name="accident_saved">Accidente registrado correctamente. Total: %1$d (vibración 5 s)</string>
+    <string name="saved_count">Accidentes registrados en esta sesión: %1$d</string>
+    <string name="error_license_plate">Ingrese la matrícula del vehículo</string>
+    <string name="error_driver_name">Ingrese el nombre del conductor</string>
+    <string name="error_driver_id">Ingrese la cédula del conductor</string>
+    <string name="error_location">Debe obtener la ubicación GPS antes de guardar</string>
+    <string name="location_error">No se pudo obtener la ubicación</string>
 </resources>
